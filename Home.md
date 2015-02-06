@@ -7,3 +7,10 @@ The idea is that normal web UIs are all on the main thread. But we could run par
 
 1. Run the application code in a worker, proxy minimal DOM diffs to the main thread, which only responds to those events and nothing more
 2. Perform simple layout ourselves in JS, perhaps in another worker, perhaps in high-performance asm.js code
+
+Goals
+=====
+
+Discuss and experiment with this stuff.
+
+Feel free to edit this wiki!
